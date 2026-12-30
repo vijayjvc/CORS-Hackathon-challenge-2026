@@ -1,0 +1,80 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "MOCK-RAN",
+        "mandal": "Ranastalam",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.694,
+          18.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "MOCK-PAL",
+        "mandal": "Palasa",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.41,
+          18.772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "MOCK-KAN",
+        "mandal": "Kanchili",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.596,
+          18.967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "MOCK-MEL",
+        "mandal": "Meliaputti",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.17,
+          18.716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "MOCK-SEE",
+        "mandal": "Seethampeta",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.766,
+          18.678
+        ]
+      }
+    }
+  ]
+}
