@@ -1,0 +1,92 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_code": "SKL-RAN-001",
+        "material": "HDPE",
+        "diameter_mm": 110,
+        "depth_m": 1.2,
+        "hdop": 0.9,
+        "sync_status": "SYNCED",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            83.69,
+            18.142
+          ],
+          [
+            83.695,
+            18.145
+          ],
+          [
+            83.701,
+            18.148
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_code": "SKL-PAL-002",
+        "material": "DI",
+        "diameter_mm": 150,
+        "depth_m": 1.5,
+        "hdop": 1.2,
+        "sync_status": "SYNCED",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            84.406,
+            18.77
+          ],
+          [
+            84.411,
+            18.773
+          ],
+          [
+            84.416,
+            18.776
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_code": "SKL-SEE-003",
+        "material": "PVC",
+        "diameter_mm": 90,
+        "depth_m": 0.9,
+        "hdop": 2.9,
+        "sync_status": "OFFLINE_QUEUED",
+        "source_type": "MOCK"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            83.762,
+            18.675
+          ],
+          [
+            83.768,
+            18.679
+          ],
+          [
+            83.774,
+            18.682
+          ]
+        ]
+      }
+    }
+  ]
+}
