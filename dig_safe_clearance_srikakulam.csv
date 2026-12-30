@@ -1,0 +1,4 @@
+Segment,Material,Depth (m),Nearest CORS,Precision (cm),Sync Status,Clearance (m),Verdict,Depth Note
+SKL-RAN-001,HDPE,1.2,MOCK-RAN,1.02,SYNCED,0.0,STOP - HIGH RISK,Within nominal RTK band
+SKL-SEE-003,PVC,0.9,MOCK-SEE,1.06,SYNCED,59355.73,CLEAR TO EXCAVATE,Shallow line; confirm depth
+SKL-PAL-002,DI,1.5,MOCK-PAL,1.02,SYNCED,102242.99,CLEAR TO EXCAVATE,Within nominal RTK band
